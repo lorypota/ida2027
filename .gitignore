@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+/rerun/results/
+/rerun/logs/
+/rerun/data_indoor/*.zip
+/rerun/data_openml/

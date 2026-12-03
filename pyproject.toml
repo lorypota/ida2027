@@ -1,0 +1,20 @@
+[project]
+name = "ida2027"
+version = "0"
+requires-python = "==3.9.*"
+dependencies = [
+    "tensorflow==2.10.1",
+    "scikit-learn==1.5.2",
+    "pandas==2.2.3",
+    "numpy==1.23.5",
+    "scipy==1.13.1",
+    "pysubgroup==0.8.0",
+    "matplotlib==3.9.4",
+    "dill==0.4.1",
+    "tabulate==0.9.0",
+    "umap-learn==0.5.6",
+    "pynndescent==0.5.13",  # 0.7.0 fails to compile with numba 0.60 on Python 3.9
+]
+
+[tool.uv]
+package = false
